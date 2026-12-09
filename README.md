@@ -74,7 +74,7 @@ All team members collaborated throughout the project. We worked together on the 
 
  Team Members
 
-- Mahmoud Allobani
+- Mahmoud Hussen Allobani
 - Abdulrahman Abdullah Qawas
 - Raneem Ibrahim Etoom
 
