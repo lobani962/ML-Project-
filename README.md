@@ -76,7 +76,7 @@ All team members collaborated throughout the project. We worked together on the 
 
 - Mahmoud Allobani
 - Abdulrahman Abdullah Qawas
-- Raneem Etoom
+- Raneem Ibrahim Etoom
 
 ---
 
